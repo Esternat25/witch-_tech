@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>With Tech</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        <img src="/images/logo with tech.png" alt="Logo With Tech">
+        <h1>WITH TECH</h1>
+    </div>
+
+    <nav>
+        <a href="/login.html">Entrar</a>
+        <a href="#produtos">Produtos</a>
+        <a href="#sobre">Sobre</a>
+    </nav>
+</header>
+
+<section class="banner">
+    <h2>WITH TECH</h2>
+    <p>Monte aqui seu setup, com os melhores prodruxos!</p>
+</section>
+
+<section id="produtos" class="produtos">
+    <h2>Prodruxos</h2>
+
+    <div class="produtos-container">
+
+        <div class="produto">
+            <div class="imagem"><img src="/images/mouse tech.png" alt="mouse"></div>
+            <h3>Mouse Gamer</h3>
+            <p>Mouse gamer bruxesco com led tricolor.</p>
+            <strong>R$ 30,00</strong>
+
+            <label>Quantidade:</label>
+            <input type="number" id="qtdMouse" min="0" value="0">
+
+            <button onclick="adicionarProduto(1)">Adicionar</button>
+        </div>
+
+        <div class="produto">
+            <div class="imagem"><img src="/images/teclado witch tech.png" alt="teclado"></div>
+            <h3>Teclado Gamer</h3>
+            <p>Teclado bruxamente brilhoso e tecnologico</p>
+            <strong>R$ 90,00</strong>
+
+            <label>Quantidade:</label>
+            <input type="number" id="qtdTeclado" min="0" value="0">
+
+            <button onclick="adicionarProduto(2)">Adicionar</button>
+        </div>
+
+        <div class="produto">
+            <div class="imagem"><img src="/images/monitor.png" alt="monitor"></div>
+            <h3>Monitor Gamer</h3>
+            <p>Monitor personalizado com alta qualidade.</p>
+            <strong>R$ 350,00</strong>
+
+            <label>Quantidade:</label>
+            <input type="number" id="qtdMonitor" min="0" value="0">
+
+            <button onclick="adicionarProduto(3)">Adicionar</button>
+        </div>
+
+    </div>
+</section>
+
+<section class="carrinho">
+    <h2>🛒 Carrinho</h2>
+
+    <div id="resultado">
+        <p>Seu carrinho está vazio.</p>
+    </div>
+
+    <button class="finalizar" onclick="finalizarCompra()">
+        Finalizar compra
+    </button>
+</section>
+
+<section id="sobre" class="sobre">
+    <h2>Sobre a With Tech</h2>
+
+    <p>
+        With Tech, loja de eletrônicos que oferece
+        prodruxos para deixar seu setup completo e bem bruxesco.
+    </p>
+</section>
+
+<footer>
+    <p>Ester Natalia Ferreira de Oliveira Nº10 & Kevin Borges Nº02 3ºSI</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
