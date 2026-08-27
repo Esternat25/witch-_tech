@@ -1,0 +1,138 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0d0812;
+    color: white;
+}
+
+
+/* MENU */
+
+header {
+    height: 80px;
+    padding: 0 8%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background: #160d20;
+    border-bottom: 1px solid #7e22ce;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 65px;
+}
+
+.logo h1 {
+    color: #c084fc;
+    font-size: 22px;
+    line-height: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+}
+
+nav a:hover {
+    color: #c084fc;
+}
+
+
+/* LOGIN */
+
+main {
+    min-height: calc(100vh - 80px);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 40px 20px;
+}
+
+.container {
+    width: 400px;
+    padding: 30px;
+
+    background: #17101d;
+
+    border: 1px solid #7e22ce;
+    border-radius: 10px;
+}
+
+.container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #c084fc;
+}
+
+.container input {
+    width: 100%;
+
+    padding: 12px;
+    margin-bottom: 12px;
+
+    background: #0b0710;
+    color: white;
+
+    border: 1px solid #7e22ce;
+    border-radius: 5px;
+}
+
+.container button {
+    width: 100%;
+
+    padding: 12px;
+
+    background: #7e22ce;
+    color: white;
+
+    border: none;
+    border-radius: 5px;
+
+    cursor: pointer;
+}
+
+.container button:hover {
+    background: #a855f7;
+}
+
+hr {
+    margin: 25px 0;
+
+    border: none;
+    border-top: 1px solid #3b1b5a;
+}
+
+
+/* CELULAR */
+
+@media (max-width: 600px) {
+
+    header {
+        padding: 0 5%;
+    }
+
+    nav {
+        display: none;
+    }
+
+    .container {
+        width: 100%;
+    }
+
+}

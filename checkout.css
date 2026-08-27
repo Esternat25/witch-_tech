@@ -1,0 +1,392 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0d0812;
+    color: white;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+header {
+    height: 80px;
+    padding: 0 8%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background: #160d20;
+
+    border-bottom: 1px solid #7e22ce;
+}
+
+
+.logo {
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+}
+
+
+.logo img {
+    width: 65px;
+}
+
+
+.logo h1 {
+    color: #c084fc;
+    font-size: 23px;
+}
+
+
+nav a {
+    color: white;
+
+    text-decoration: none;
+
+    margin-left: 25px;
+}
+
+
+nav a:hover {
+    color: #c084fc;
+}
+
+
+/* =========================
+   CHECKOUT
+========================= */
+
+.checkout {
+    width: 84%;
+
+    margin: 50px auto;
+
+    min-height: 600px;
+}
+
+
+.checkout > h2 {
+    text-align: center;
+
+    color: #c084fc;
+
+    font-size: 32px;
+
+    margin-bottom: 8px;
+}
+
+
+.subtitulo {
+    text-align: center;
+
+    color: #aaa;
+
+    margin-bottom: 35px;
+}
+
+
+.checkout-container {
+    display: flex;
+
+    gap: 30px;
+
+    align-items: flex-start;
+}
+
+
+/* =========================
+   RESUMO
+========================= */
+
+.resumo {
+    width: 50%;
+
+    background: #160d20;
+
+    border: 1px solid #3b1b5a;
+
+    border-radius: 10px;
+
+    padding: 25px;
+}
+
+
+.resumo h3 {
+    color: #c084fc;
+
+    margin-bottom: 20px;
+}
+
+
+#listaCheckout {
+    background: #0b0710;
+
+    border-radius: 7px;
+
+    padding: 15px;
+
+    min-height: 100px;
+}
+
+
+.item-checkout {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 12px 0;
+
+    border-bottom: 1px solid #302039;
+}
+
+
+.item-checkout:last-child {
+    border-bottom: none;
+}
+
+
+.item-info strong {
+    display: block;
+
+    color: white;
+
+    margin-bottom: 5px;
+}
+
+
+.item-info span {
+    color: #aaa;
+
+    font-size: 14px;
+}
+
+
+.item-preco {
+    color: #c084fc;
+
+    font-weight: bold;
+}
+
+
+.resumo hr {
+    border: none;
+
+    border-top: 1px solid #3b1b5a;
+
+    margin: 20px 0;
+}
+
+
+.valores p {
+    display: flex;
+
+    justify-content: space-between;
+
+    color: #aaa;
+
+    margin-bottom: 12px;
+}
+
+
+.valores h3 {
+    display: flex;
+
+    justify-content: space-between;
+
+    color: white;
+
+    font-size: 22px;
+
+    margin-top: 15px;
+}
+
+
+.valores h3 span {
+    color: #c084fc;
+}
+
+
+/* =========================
+   DADOS
+========================= */
+
+.dados {
+    width: 50%;
+
+    background: #160d20;
+
+    border: 1px solid #3b1b5a;
+
+    border-radius: 10px;
+
+    padding: 25px;
+}
+
+
+.dados h3 {
+    color: #c084fc;
+
+    margin-bottom: 20px;
+}
+
+
+.dados label {
+    display: block;
+
+    margin-bottom: 7px;
+
+    margin-top: 15px;
+}
+
+
+.dados input[type="text"] {
+    width: 100%;
+
+    padding: 11px;
+
+    background: #0b0710;
+
+    color: white;
+
+    border: 1px solid #4c1d95;
+
+    border-radius: 5px;
+
+    outline: none;
+}
+
+
+.dados input[type="text"]:focus {
+    border-color: #a855f7;
+}
+
+
+/* =========================
+   PAGAMENTO
+========================= */
+
+.titulo-pagamento {
+    margin-top: 30px;
+}
+
+
+.pagamento {
+    display: flex;
+
+    gap: 10px;
+
+    flex-direction: column;
+}
+
+
+.pagamento label {
+    margin: 0;
+
+    padding: 12px;
+
+    background: #0b0710;
+
+    border: 1px solid #3b1b5a;
+
+    border-radius: 6px;
+
+    cursor: pointer;
+}
+
+
+.pagamento label:hover {
+    border-color: #a855f7;
+}
+
+
+.pagamento input {
+    margin-right: 8px;
+}
+
+
+/* =========================
+   BOTÃO
+========================= */
+
+.finalizar-pedido {
+    width: 100%;
+
+    margin-top: 25px;
+
+    padding: 13px;
+
+    background: #7e22ce;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 5px;
+
+    cursor: pointer;
+
+    font-size: 16px;
+
+    font-weight: bold;
+}
+
+
+.finalizar-pedido:hover {
+    background: #a855f7;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    padding: 20px;
+
+    text-align: center;
+
+    color: #777;
+
+    border-top: 1px solid #24152f;
+}
+
+
+/* =========================
+   RESPONSIVO
+========================= */
+
+@media (max-width: 800px) {
+
+    nav {
+        display: none;
+    }
+
+
+    .checkout {
+        width: 90%;
+    }
+
+
+    .checkout-container {
+        flex-direction: column;
+    }
+
+
+    .resumo,
+    .dados {
+        width: 100%;
+    }
+
+}
